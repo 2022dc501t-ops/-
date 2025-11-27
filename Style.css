@@ -1,0 +1,41 @@
+/* --- style.css 맨 아래에 추가 (여백 다이어트) --- */
+
+/* 1. 전체 컨테이너 상단 여백 줄이기 */
+.container {
+    padding-top: 5px; /* 위쪽 공간 최소화 */
+}
+
+/* 2. 제목(학급 점수판-5) 위아래 여백 대폭 축소 */
+h1 {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    /* 폰트 크기는 그대로 유지됨 */
+}
+
+/* 3. 상단(학급점수)과 하단(모둠점수) 사이의 간격 줄이기 */
+#display-area {
+    gap: 10px; /* 기존 20~30px에서 10px로 축소 */
+}
+
+/* 4. [하단] 모둠 점수판 제목 및 여백 줄이기 */
+#bottom-row h2 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* 5. 모둠 카드들 사이의 간격 줄이기 (더 촘촘하게) */
+.scoreboard {
+    margin-top: 0; /* 위쪽 여백 제거 */
+    gap: 10px;     /* 카드 사이 간격 줄임 */
+    padding-bottom: 20px; /* 맨 아래 여백도 조금 줄임 */
+}
+
+/* 6. 모둠 카드 내부 여백을 살짝 줄임 (내용물 크기는 유지) */
+.team-card {
+    padding: 10px; /* 카드 테두리와 내용물 사이 간격 축소 */
+}
+
+/* 7. 학급 점수판(흰 박스) 내부 위아래 여백도 조금 정리 */
+.main-scoreboard {
+    padding: 20px; /* 기존 30px에서 줄임 */
+}
